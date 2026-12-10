@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.ranger {
+    background-color: rgb(238, 162, 219);
+    font-family:Verdana, 'DejaVu Sans', sans-serif;
+}
+
+.ranger.aka {
+    font-size:24px;
+}
+
+#loner1 {
+    color:blue;
+    font-size:36px;
+}
+
+#loner2 {
+    background-color:rgb(139, 224, 139);
+    font-weight: bold;
+    font-size:24px;
+}
