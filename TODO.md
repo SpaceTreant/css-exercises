@@ -1,11 +1,11 @@
 # foundations
 
-- [ ]  intro-to-css
+- [x]  intro-to-css
 	- [x] 01 css-methods
 	- [x] 02 class-id-selectors
-	- [ ] 03 grouping-selectors
-	- [ ] 04 chaining-selectors
-	- [ ] 05 descendant-combinator
+	- [x] 03 grouping-selectors
+	- [x] 04 chaining-selectors
+	- [x] 05 descendant-combinator
 -  block-and-inline
 	- [x] margin and padding 1
 	- margin and padding 2
