@@ -6,8 +6,9 @@
 	- [x] 03 grouping-selectors
 	- [x] 04 chaining-selectors
 	- [x] 05 descendant-combinator
+- [ ] cascade
+    - [ ] 01 cascade fix
 -  block-and-inline
 	- [x] margin and padding 1
 	- margin and padding 2
--  cascade
 -  flex
