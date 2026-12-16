@@ -8,7 +8,7 @@
 	- [x] 05 descendant-combinator
 - [x] cascade
     - [x] 01 cascade fix
-- [ ] block-and-inline
+- [x] block-and-inline
 	- [x] margin and padding 1
-	- [ ] margin and padding 2
+	- [x] margin and padding 2
 -  flex
