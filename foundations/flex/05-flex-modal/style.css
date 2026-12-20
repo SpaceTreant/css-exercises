@@ -17,12 +17,18 @@ body {
 
 .modal {
   background: white;
-  width: 480px;
-  border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  width: 480px;
+
+  border-radius: 10px;
+  padding:15px;  
+
+  display:flex;
+  flex-direction:row;
+  gap:15px;
 }
 
-.icon {
+.modal .icon {
   color: royalblue;
   font-size: 26px;
   font-weight: 700;
@@ -33,9 +39,29 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex:none;
 }
 
-.close-button {
+.modal .container {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.container .header {
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.header p {
+  margin:0;
+  font-weight:bold;
+  font-size:1.1rem;
+}
+
+.header .close-button {
   background: #eee;
   border-radius: 50%;
   color: #888;
@@ -48,6 +74,7 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
+  flex:none;
 }
 
 button {

@@ -1,6 +1,12 @@
 .header  {
+  padding: 2%;
   font-family: monospace;
   background: papayawhip;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {
@@ -12,14 +18,18 @@
 }
 
 ul {
-  /* this removes the dots on the list items*/
   list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  justify-content: space-between;
+  gap:13px;
 }
 
 a {
   font-size: 22px;
   background: white;
   padding: 8px;
-  /* this removes the line under the links */
   text-decoration: none;
 }
